@@ -3,7 +3,7 @@ export const PASSCODES = ['2612'] as const
 export const PASSCODE = PASSCODES[0]
 
 /** Birthday girl — used across stages */
-export const HER_NAME = 'Kashaf'
+export const HER_NAME = 'My Love'
 
 export const WRONG_ROASTS = [
   'not even close 😭',
