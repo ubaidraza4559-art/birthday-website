@@ -116,7 +116,7 @@ export function PasscodeStage({ onUnlock }: Props) {
               transition={{ type: 'spring', stiffness: 320, damping: 14 }}
               className="font-display text-4xl font-extrabold text-rose-deep md:text-5xl"
             >
-              Wrong passcode!
+              Wrong secret code!
             </motion.h1>
             <p className="mt-4 font-display text-2xl text-ink/75">{WRONG_ROASTS[roastIndex]}</p>
             <motion.button
@@ -159,7 +159,7 @@ export function PasscodeStage({ onUnlock }: Props) {
             Private portal
           </p>
           <h1 className="mt-3 font-display text-4xl font-extrabold leading-tight md:text-5xl">
-            Enter passcode,
+            Enter your secret code,
             <br />
             <span className="text-rose-deep">{HER_NAME}</span>
           </h1>
