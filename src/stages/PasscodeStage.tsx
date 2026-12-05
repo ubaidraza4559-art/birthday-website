@@ -145,7 +145,7 @@ export function PasscodeStage({ onUnlock }: Props) {
           <motion.div
             animate={{ rotate: [0, -3, 3, 0], y: [0, -6, 0] }}
             transition={{ repeat: Infinity, duration: 3.2, ease: 'easeInOut' }}
-            className="relative flex h-[86%] w-[86%] items-center justify-center rounded-[2.2rem] border-[5px] border-white bg-gradient-to-b from-white to-petal shadow-[0_8px_0_rgba(230,57,86,0.2),0_22px_50px_rgba(230,57,86,0.25)]"
+            className="relative flex h-[86%] w-[86%] items-center justify-center rounded-[2.2rem] border-[5px] border-white bg-gradient-to-b from-white to-petal shadow-[0_8px_0_rgba(255,107,157,0.2),0_22px_50px_rgba(255,107,157,0.25)]"
           >
             <CuteHeart size={88} />
             <span className="absolute -left-2 top-6 text-3xl">⭐</span>
@@ -174,7 +174,7 @@ export function PasscodeStage({ onUnlock }: Props) {
                 animate={filled ? { scale: [0.8, 1.15, 1] } : {}}
                 className={`flex h-14 w-12 items-center justify-center rounded-2xl border-[3px] text-2xl font-extrabold transition ${
                   filled
-                    ? 'border-white bg-gradient-to-b from-rose to-rose-deep text-white shadow-[0_4px_0_rgba(200,30,58,0.5)]'
+                    ? 'border-white bg-gradient-to-b from-rose to-rose-deep text-white shadow-[0_4px_0_rgba(224,72,120,0.5)]'
                     : 'border-petal bg-white/90 text-transparent'
                 }`}
               >
@@ -205,7 +205,7 @@ export function PasscodeStage({ onUnlock }: Props) {
                   whileHover={{ scale: 1.08, rotate: key === '⌫' ? 0 : -3 }}
                   whileTap={{ scale: 0.9 }}
                   onClick={() => press(key)}
-                  className="h-14 rounded-2xl border-[3px] border-white bg-white text-xl font-extrabold text-rose-deep shadow-[0_4px_0_rgba(230,57,86,0.18)]"
+                  className="h-14 rounded-2xl border-[3px] border-white bg-white text-xl font-extrabold text-rose-deep shadow-[0_4px_0_rgba(255,107,157,0.18)]"
                 >
                   {key}
                 </motion.button>
@@ -223,7 +223,7 @@ function CuteHeart({ size }: { size: number }) {
     <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden className="sticker">
       <path
         d="M50 88 C20 65 8 48 8 32 C8 18 18 10 30 10 C40 10 47 16 50 22 C53 16 60 10 70 10 C82 10 92 18 92 32 C92 48 80 65 50 88Z"
-        fill="#e63956"
+        fill="#ff6b9d"
         stroke="#fff"
         strokeWidth="5"
       />

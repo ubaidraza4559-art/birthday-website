@@ -34,7 +34,7 @@ export function PrankToast({ trigger }: Props) {
           transition={{ type: 'spring', stiffness: 380, damping: 18 }}
           className="fixed left-1/2 top-4 z-[90] w-[min(92vw,340px)] -translate-x-1/2"
         >
-          <div className="relative overflow-hidden rounded-2xl border-[3px] border-white bg-white px-4 py-3 shadow-[0_8px_0_rgba(230,57,86,0.25),0_20px_40px_rgba(61,10,20,0.2)]">
+          <div className="relative overflow-hidden rounded-2xl border-[3px] border-white bg-white px-4 py-3 shadow-[0_8px_0_rgba(255,107,157,0.25),0_20px_40px_rgba(61,42,74,0.2)]">
             <div className="flex items-start gap-3">
               <span className="text-2xl">🔔</span>
               <div>

@@ -64,7 +64,7 @@ export function Butterfly({
       aria-hidden
     >
       <svg viewBox="0 0 300 220" width={size} height={(size * 220) / 300}>
-        <ellipse cx="150" cy="110" rx="13" ry="55" fill="#4a1120" />
+        <ellipse cx="150" cy="110" rx="13" ry="55" fill="#4d344b" />
         <motion.g
           animate={{ scaleX: [1, 0.55, 1] }}
           transition={{ repeat: Infinity, duration: 0.28, ease: 'easeInOut' }}
@@ -72,19 +72,19 @@ export function Butterfly({
         >
           <path
             d="M140 100 C80 20 15 35 35 105 C55 160 105 145 140 120Z"
-            fill="#ff5c73"
+            fill="#ff77a8"
           />
           <path
             d="M160 100 C220 20 285 35 265 105 C245 160 195 145 160 120Z"
-            fill="#ff5c73"
+            fill="#ff77a8"
           />
           <path
             d="M140 120 C92 105 60 145 85 185 C110 215 135 165 145 135Z"
-            fill="#f2b183"
+            fill="#ffb86b"
           />
           <path
             d="M160 120 C208 105 240 145 215 185 C190 215 165 165 155 135Z"
-            fill="#f2b183"
+            fill="#ffb86b"
           />
         </motion.g>
       </svg>
@@ -96,10 +96,10 @@ export type TulipColor = 'red' | 'pink' | 'yellow' | 'purple' | 'orange'
 
 const TULIP_FILLS: Record<TulipColor, { outer: string; inner: string }> = {
   red: { outer: '#e83f5b', inner: '#ff6178' },
-  pink: { outer: '#ff5c73', inner: '#ff8fa3' },
-  yellow: { outer: '#e8b64c', inner: '#ffd56a' },
-  purple: { outer: '#c81e3a', inner: '#e63956' },
-  orange: { outer: '#d64541', inner: '#ff7a5c' },
+  pink: { outer: '#f26fa5', inner: '#ff9ac0' },
+  yellow: { outer: '#f6b936', inner: '#ffd76b' },
+  purple: { outer: '#8d43c7', inner: '#b86de5' },
+  orange: { outer: '#f47721', inner: '#ffad52' },
 }
 
 type TulipProps = {
@@ -148,12 +148,12 @@ export function AnimatedTulip({
       >
         <path
           d="M108 180 C106 245 104 315 105 400"
-          stroke="#4a6b4a"
+          stroke="#3b8f55"
           strokeWidth="14"
           fill="none"
         />
-        <path d="M106 300 C70 270 38 286 28 330 C62 325 91 317 108 296" fill="#5c7a52" />
-        <path d="M108 390 C80 350 53 346 30 370 C57 392 83 403 108 400" fill="#4a6b4a" />
+        <path d="M106 300 C70 270 38 286 28 330 C62 325 91 317 108 296" fill="#55a85f" />
+        <path d="M108 390 C80 350 53 346 30 370 C57 392 83 403 108 400" fill="#438e52" />
         <path
           d="M108 215 C53 207 20 164 29 82 C67 100 91 127 108 160 C125 127 151 100 188 82 C197 164 163 207 108 215Z"
           fill={fills.outer}
@@ -189,8 +189,8 @@ export function AnimatedGiftBox({ open, onOpen, className = '', size = 140 }: Gi
     >
       <svg viewBox="0 0 420 360" width={size} height={(size * 360) / 420} aria-hidden>
         {/* box body */}
-        <rect x="35" y="155" width="350" height="170" rx="12" fill="#e87a8a" />
-        <path d="M195 155V325M35 200H385" stroke="#d91e42" strokeWidth="24" />
+        <rect x="35" y="155" width="350" height="170" rx="12" fill="#f7a7c9" />
+        <path d="M195 155V325M35 200H385" stroke="#e83d70" strokeWidth="24" />
 
         {/* lid */}
         <motion.g
@@ -198,13 +198,13 @@ export function AnimatedGiftBox({ open, onOpen, className = '', size = 140 }: Gi
           transition={{ type: 'spring', stiffness: 160, damping: 12 }}
           style={{ transformOrigin: '80px 155px' }}
         >
-          <rect x="35" y="105" width="350" height="65" rx="10" fill="#ffd0d8" />
-          <path d="M195 105V170M35 135H385" stroke="#d91e42" strokeWidth="24" />
+          <rect x="35" y="105" width="350" height="65" rx="10" fill="#ffbfdc" />
+          <path d="M195 105V170M35 135H385" stroke="#e83d70" strokeWidth="24" />
           <path
             d="M210 105 C160 55 102 58 108 96 C114 130 173 120 210 105 C247 120 306 130 312 96 C318 58 260 55 210 105Z"
-            fill="#e63956"
+            fill="#ff3f6c"
           />
-          <path d="M210 105V58" stroke="#b3122e" strokeWidth="14" />
+          <path d="M210 105V58" stroke="#d72f5c" strokeWidth="14" />
         </motion.g>
       </svg>
     </motion.button>
@@ -229,9 +229,9 @@ export function SurpriseTooltip({ title, visible, className = '' }: TooltipProps
       }
       transition={{ type: 'spring', stiffness: 320, damping: 18 }}
     >
-      <div className="relative max-w-[220px] rounded-2xl border-[3px] border-[#f2c4cc] bg-[#a3122e] px-4 py-3 text-left shadow-lg">
+      <div className="relative max-w-[220px] rounded-2xl border-[3px] border-[#f5c3ff] bg-[#9b42c7] px-4 py-3 text-left shadow-lg">
         <p className="font-display text-sm font-extrabold leading-snug text-white">{title}</p>
-        <div className="absolute -bottom-2 left-8 h-4 w-4 rotate-45 border-b-[3px] border-r-[3px] border-[#f2c4cc] bg-[#a3122e]" />
+        <div className="absolute -bottom-2 left-8 h-4 w-4 rotate-45 border-b-[3px] border-r-[3px] border-[#f5c3ff] bg-[#9b42c7]" />
       </div>
     </motion.div>
   )
@@ -251,7 +251,7 @@ export function HeartSparkles({ className = '', size = 72 }: Props) {
     >
       <path
         d="M150 205 C110 170 35 125 55 70 C72 25 125 40 150 82 C175 40 228 25 245 70 C265 125 190 170 150 205Z"
-        fill="#e63956"
+        fill="#ff5d8f"
       />
       <g fill="#ffd86b">
         <circle cx="35" cy="40" r="8" />

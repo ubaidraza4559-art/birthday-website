@@ -42,16 +42,16 @@ export function FunFactsStage({ onNext }: Props) {
     <StageShell mascot="idle">
       <div className="mx-auto max-w-2xl">
         <h1 className="text-center font-display text-4xl font-extrabold md:text-5xl">
-          <span className="inline-block rounded-2xl border-[3px] border-white bg-rose px-2.5 py-1 text-white shadow-[0_4px_0_rgba(200,30,58,0.45)]">
+          <span className="inline-block rounded-2xl border-[3px] border-white bg-rose px-2.5 py-1 text-white shadow-[0_4px_0_rgba(224,72,120,0.45)]">
             Fun
           </span>{' '}
-          <span className="inline-block rounded-2xl border-[3px] border-white bg-sky px-2.5 py-1 text-white shadow-[0_4px_0_rgba(201,106,90,0.45)]">
+          <span className="inline-block rounded-2xl border-[3px] border-white bg-sky px-2.5 py-1 text-white shadow-[0_4px_0_rgba(80,150,220,0.45)]">
             facts
           </span>{' '}
           <span className="inline-block rounded-2xl border-[3px] border-white bg-sunny px-2.5 py-1 text-ink shadow-[0_4px_0_rgba(230,180,60,0.55)]">
             about
           </span>{' '}
-          <span className="inline-block rounded-2xl border-[3px] border-white bg-lavender px-2.5 py-1 text-white shadow-[0_4px_0_rgba(176,58,91,0.45)]">
+          <span className="inline-block rounded-2xl border-[3px] border-white bg-lavender px-2.5 py-1 text-white shadow-[0_4px_0_rgba(140,110,220,0.45)]">
             us
           </span>
         </h1>

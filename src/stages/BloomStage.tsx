@@ -34,10 +34,10 @@ export function BloomStage({ onNext }: Props) {
 
   const lanterns = useMemo(
     () => [
-      { left: '8%', delay: 0, scale: 0.85, hue: '#ff8fa3' },
-      { left: '22%', delay: 0.4, scale: 1, hue: '#e8b64c' },
-      { left: '72%', delay: 0.2, scale: 0.9, hue: '#b03a5b' },
-      { left: '86%', delay: 0.7, scale: 1.05, hue: '#e78a7a' },
+      { left: '8%', delay: 0, scale: 0.85, hue: '#ff9ec7' },
+      { left: '22%', delay: 0.4, scale: 1, hue: '#ffd56a' },
+      { left: '72%', delay: 0.2, scale: 0.9, hue: '#c9b6ff' },
+      { left: '86%', delay: 0.7, scale: 1.05, hue: '#7ec8ff' },
     ],
     [],
   )
@@ -134,9 +134,9 @@ export function BloomStage({ onNext }: Props) {
           style={{
             background: `
               radial-gradient(ellipse at 78% 12%, rgba(255, 213, 106, 0.35), transparent 42%),
-              radial-gradient(ellipse at 20% 30%, rgba(230,57,86, 0.28), transparent 48%),
-              radial-gradient(ellipse at 50% 85%, rgba(90,20,30, 0.45), transparent 55%),
-              linear-gradient(180deg, #2b0a12 0%, #4a1120 28%, #6e1b2e 52%, #a83a50 78%, #d6455a 100%)
+              radial-gradient(ellipse at 20% 30%, rgba(255, 107, 157, 0.28), transparent 48%),
+              radial-gradient(ellipse at 50% 85%, rgba(90, 40, 90, 0.45), transparent 55%),
+              linear-gradient(180deg, #2a1f4a 0%, #3d2f66 28%, #5a3d7a 52%, #8a4a6a 78%, #c96b7a 100%)
             `,
           }}
         />
@@ -209,11 +209,11 @@ export function BloomStage({ onNext }: Props) {
                   <radialGradient id="moonGlow" cx="35%" cy="30%" r="65%">
                     <stop offset="0%" stopColor="#fffef0" />
                     <stop offset="55%" stopColor="#ffe9a8" />
-                    <stop offset="100%" stopColor="#e8b64c" />
+                    <stop offset="100%" stopColor="#ffd56a" />
                   </radialGradient>
                 </defs>
                 <circle cx="50" cy="50" r="36" fill="url(#moonGlow)" />
-                <circle cx="62" cy="42" r="28" fill="#4a1120" opacity="0.35" />
+                <circle cx="62" cy="42" r="28" fill="#3d2f66" opacity="0.35" />
               </svg>
             </div>
           </motion.div>
@@ -232,10 +232,10 @@ export function BloomStage({ onNext }: Props) {
               transition={{ type: 'spring', stiffness: 240, damping: 14 }}
               className="mt-3 font-display text-4xl font-extrabold leading-[1.1] text-transparent md:text-6xl"
               style={{
-                backgroundImage: 'linear-gradient(135deg, #fff0f0 0%, #ffc2cc 40%, #ffd56a 100%)',
+                backgroundImage: 'linear-gradient(135deg, #fff5fb 0%, #ffb3d1 40%, #ffe566 100%)',
                 WebkitBackgroundClip: 'text',
                 backgroundClip: 'text',
-                filter: 'drop-shadow(0 4px 20px rgba(230,57,86,0.35))',
+                filter: 'drop-shadow(0 4px 20px rgba(255,107,157,0.35))',
               }}
             >
               Happiest Birthday,
@@ -290,9 +290,9 @@ export function BloomStage({ onNext }: Props) {
                 width={210}
                 height={56}
                 bottom={0}
-                fill="linear-gradient(180deg,#ffe9a8 0%,#e8b64c 100%)"
+                fill="linear-gradient(180deg,#ffe9a8 0%,#ffd56a 100%)"
                 frosting="#fff6c8"
-                dot="#e63956"
+                dot="#ff6b9d"
                 dots={5}
                 fallFrom={-320}
                 tilt={-10}
@@ -304,8 +304,8 @@ export function BloomStage({ onNext }: Props) {
                 width={158}
                 height={44}
                 bottom={48}
-                fill="linear-gradient(180deg,#ffc2cc 0%,#e63956 100%)"
-                frosting="#ffd0d8"
+                fill="linear-gradient(180deg,#ffb3d1 0%,#ff6b9d 100%)"
+                frosting="#ffc4dc"
                 dot="#fff"
                 dots={4}
                 fallFrom={-360}
@@ -318,9 +318,9 @@ export function BloomStage({ onNext }: Props) {
                 width={108}
                 height={36}
                 bottom={84}
-                fill="linear-gradient(180deg,#fff0f0 0%,#ffd9de 100%)"
+                fill="linear-gradient(180deg,#fff5fb 0%,#ffd0e4 100%)"
                 frosting="#ffffff"
-                dot="#e63956"
+                dot="#ff6b9d"
                 dots={3}
                 fallFrom={-400}
                 tilt={-8}
@@ -558,8 +558,8 @@ function Candle({
   lit: boolean
   blowing: boolean
 }) {
-  const wax = ['#ff5c73', '#d96a5a', '#ffd56a', '#c25a72', '#ff8fa3'][index]
-  const waxDeep = ['#b3122e', '#a83a50', '#e0b020', '#8a2440', '#d94f6a'][index]
+  const wax = ['#ff7aa8', '#6eb8ff', '#ffe066', '#b8a0ff', '#ff9ec7'][index]
+  const waxDeep = ['#e04878', '#3d8fd4', '#e0b020', '#7a62d4', '#e070a0'][index]
 
   return (
     <div className="relative flex w-[18px] flex-col items-center">
@@ -603,7 +603,7 @@ function Candle({
               style={{
                 borderRadius: '50% 50% 50% 50% / 55% 55% 45% 45%',
                 background:
-                  'radial-gradient(circle at 50% 72%, #fffce8 0%, #ffd56a 28%, #ffb347 58%, #ff6b35 100%)',
+                  'radial-gradient(circle at 50% 72%, #fffce8 0%, #ffe566 28%, #ffb347 58%, #ff6b35 100%)',
                 boxShadow:
                   '0 0 8px rgba(255, 200, 80, 0.95), 0 0 16px rgba(255, 120, 40, 0.5)',
               }}
@@ -624,7 +624,7 @@ function Candle({
         </motion.span>
       )}
 
-      <div className="z-[1] h-[5px] w-[1.5px] rounded-full bg-[#2b0a12]/90" />
+      <div className="z-[1] h-[5px] w-[1.5px] rounded-full bg-[#2a1a36]/90" />
 
       {/* Glossy wax with soft drip tip into frosting */}
       <div className="relative">

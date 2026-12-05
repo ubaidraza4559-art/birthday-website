@@ -22,7 +22,7 @@ type Particle = {
   emoji?: string
 }
 
-const CONFETTI = ['#e63956', '#e78a7a', '#ffd56a', '#f0c297', '#b03a5b', '#ff8fa3', '#fff', '#ffc2cc']
+const CONFETTI = ['#ff6b9d', '#7ec8ff', '#ffe566', '#7eefc5', '#c9b6ff', '#ff9ec7', '#fff', '#ffb3d1']
 
 /** Scene geometry (viewBox 0 0 640 360) */
 const TIP_X = 198
@@ -195,12 +195,12 @@ export function BowStage({ onComplete }: Props) {
                   <stop offset="100%" stopColor="#8a5a2b" />
                 </linearGradient>
                 <radialGradient id="heartTip" cx="35%" cy="30%" r="70%">
-                  <stop offset="0%" stopColor="#ffc2cc" />
-                  <stop offset="55%" stopColor="#e63956" />
-                  <stop offset="100%" stopColor="#b3122e" />
+                  <stop offset="0%" stopColor="#ffb3d1" />
+                  <stop offset="55%" stopColor="#ff6b9d" />
+                  <stop offset="100%" stopColor="#d63a72" />
                 </radialGradient>
                 <filter id="bowShadow" x="-20%" y="-10%" width="140%" height="130%">
-                  <feDropShadow dx="3" dy="6" stdDeviation="5" floodColor="#3d0a14" floodOpacity="0.22" />
+                  <feDropShadow dx="3" dy="6" stdDeviation="5" floodColor="#3d2a4a" floodOpacity="0.22" />
                 </filter>
                 <filter id="softGlow">
                   <feGaussianBlur stdDeviation="3" result="b" />
@@ -211,7 +211,7 @@ export function BowStage({ onComplete }: Props) {
                 </filter>
               </defs>
 
-              <ellipse cx="150" cy="338" rx="70" ry="12" fill="#3d0a14" opacity="0.1" />
+              <ellipse cx="150" cy="338" rx="70" ry="12" fill="#3d2a4a" opacity="0.1" />
 
               <motion.g
                 style={{ rotate: limbBend }}
@@ -280,14 +280,14 @@ export function BowStage({ onComplete }: Props) {
                 cy={MID_Y}
                 rx={40}
                 ry={70}
-                fill="#e63956"
+                fill="#ff6b9d"
                 style={{ opacity: tensionGlow }}
               />
 
               <motion.path
                 d={stringPath}
                 fill="none"
-                stroke="#3d0a14"
+                stroke="#3d2a4a"
                 strokeWidth="4.5"
                 strokeLinecap="round"
                 opacity="0.2"
@@ -483,21 +483,21 @@ function ArrowGraphic({
 
       <path
         d={`M ${featherX} ${cy} Q ${featherX - 4} ${cy - 16} ${featherX + 14} ${cy - 18} Q ${featherX + 6} ${cy - 4} ${featherX + 18} ${cy}`}
-        fill="#b03a5b"
+        fill="#c9b6ff"
         stroke="#fff"
         strokeWidth="1"
         opacity="0.95"
       />
       <path
         d={`M ${featherX} ${cy} Q ${featherX - 4} ${cy + 16} ${featherX + 14} ${cy + 18} Q ${featherX + 6} ${cy + 4} ${featherX + 18} ${cy}`}
-        fill="#e78a7a"
+        fill="#7ec8ff"
         stroke="#fff"
         strokeWidth="1"
         opacity="0.95"
       />
       <path
         d={`M ${featherX + 4} ${cy} Q ${featherX + 10} ${cy - 10} ${featherX + 22} ${cy - 6} Q ${featherX + 14} ${cy} ${featherX + 22} ${cy}`}
-        fill="#ff8fa3"
+        fill="#ff9ec7"
         stroke="#fff"
         strokeWidth="0.8"
         opacity="0.9"
@@ -542,7 +542,7 @@ function LatexBalloon({
           d={`M ${cx - 28} ${cy - 10} L ${cx - 40} ${cy - 36} M ${cx + 10} ${cy - 30} L ${cx + 28} ${cy - 48}
               M ${cx + 32} ${cy} L ${cx + 52} ${cy - 8} M ${cx + 18} ${cy + 28} L ${cx + 36} ${cy + 44}
               M ${cx - 16} ${cy + 30} L ${cx - 30} ${cy + 48} M ${cx - 34} ${cy + 4} L ${cx - 52} ${cy + 12}`}
-          stroke="#e63956"
+          stroke="#ff6b9d"
           strokeWidth="3"
           strokeLinecap="round"
           fill="none"
@@ -565,9 +565,9 @@ function LatexBalloon({
     >
       <defs>
         <radialGradient id={body} cx="32%" cy="28%" r="68%">
-          <stop offset="0%" stopColor="#ffd0d8" />
-          <stop offset="42%" stopColor="#e63956" />
-          <stop offset="100%" stopColor="#a3122e" />
+          <stop offset="0%" stopColor="#ffc4dc" />
+          <stop offset="42%" stopColor="#ff6b9d" />
+          <stop offset="100%" stopColor="#c2185b" />
         </radialGradient>
         <radialGradient id={shine} cx="30%" cy="25%" r="40%">
           <stop offset="0%" stopColor="#fff" stopOpacity="0.95" />
@@ -580,7 +580,7 @@ function LatexBalloon({
         </linearGradient>
       </defs>
 
-      <ellipse cx={cx} cy={cy + 78} rx={28} ry={8} fill="#3d0a14" opacity="0.12" />
+      <ellipse cx={cx} cy={cy + 78} rx={28} ry={8} fill="#3d2a4a" opacity="0.12" />
 
       <path
         d={`M ${cx} ${cy - 48}
@@ -598,7 +598,7 @@ function LatexBalloon({
 
       <path
         d={`M ${cx - 5} ${cy + 50} L ${cx} ${cy + 60} L ${cx + 5} ${cy + 50} Z`}
-        fill="#b3122e"
+        fill="#e04878"
         stroke="#fff"
         strokeWidth="1.5"
       />
@@ -624,7 +624,7 @@ function LatexBalloon({
         x={cx}
         y={cy + 118}
         textAnchor="middle"
-        fill="rgba(61,10,20,0.45)"
+        fill="rgba(61,42,74,0.45)"
         style={{ fontSize: 11, fontWeight: 800, fontFamily: 'inherit' }}
       >
         hit me!

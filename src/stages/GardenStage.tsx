@@ -101,8 +101,8 @@ export function GardenStage({ onNext }: Props) {
           style={{
             background: `
               radial-gradient(ellipse at 78% 10%, rgba(255, 220, 140, 0.45), transparent 42%),
-              radial-gradient(ellipse at 20% 20%, rgba(230,120,130, 0.25), transparent 45%),
-              linear-gradient(180deg, #4a1120 0%, #8a2438 26%, #d6455a 52%, #f2a65a 76%, #5c1a26 100%)
+              radial-gradient(ellipse at 20% 20%, rgba(255, 170, 200, 0.25), transparent 45%),
+              linear-gradient(180deg, #7ec8ff 0%, #b8e4ff 22%, #e8f6ff 42%, #dff8e8 62%, #8fe0a8 82%, #5cbc7a 100%)
             `,
           }}
         />
@@ -110,11 +110,11 @@ export function GardenStage({ onNext }: Props) {
         {/* Full garden floor — covers lower half edge-to-edge */}
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-[48%] bg-gradient-to-t from-[#4a6b4a] via-[#5c7a52] to-transparent"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[48%] bg-gradient-to-t from-[#3d9a5c] via-[#5cbc7a] to-transparent"
         />
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-[28%] bg-gradient-to-t from-[#3d5c40] to-transparent"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[28%] bg-gradient-to-t from-[#2f8a50] to-transparent"
         />
 
         {/* Path */}
@@ -255,7 +255,7 @@ export function GardenStage({ onNext }: Props) {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ type: 'spring', stiffness: 240, damping: 16 }}
           >
-            <div className="w-full rounded-[1.8rem] border-[4px] border-[#e87a8a] bg-[#5c1a26]/90 px-5 py-6 text-center shadow-[0_12px_40px_rgba(90,20,30,0.45)] backdrop-blur-sm md:px-8">
+            <div className="w-full rounded-[1.8rem] border-[4px] border-[#f7b3d8] bg-[#5a3767]/90 px-5 py-6 text-center shadow-[0_12px_40px_rgba(90,55,103,0.45)] backdrop-blur-sm md:px-8">
               <p className="font-display text-3xl font-extrabold text-white md:text-4xl">
                 {GARDEN_CARD.title}
               </p>
@@ -264,7 +264,7 @@ export function GardenStage({ onNext }: Props) {
                   {line}
                 </p>
               ))}
-              <p className="mt-4 text-sm font-bold text-[#ffd9de]">{GARDEN_CARD.wish}</p>
+              <p className="mt-4 text-sm font-bold text-[#ffd4e8]">{GARDEN_CARD.wish}</p>
             </div>
 
             <div className="mt-3">

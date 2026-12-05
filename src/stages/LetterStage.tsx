@@ -37,7 +37,7 @@ export function LetterStage({ onNext }: Props) {
                 aria-label="Open envelope"
                 style={{ perspective: 1000 }}
               >
-                <div className="relative h-56 overflow-hidden rounded-[1.6rem] border-[4px] border-white bg-gradient-to-br from-[#ffe9a8] to-[#e8b64c] shadow-[0_8px_0_rgba(230,180,60,0.45),0_25px_50px_rgba(61,10,20,0.12)]">
+                <div className="relative h-56 overflow-hidden rounded-[1.6rem] border-[4px] border-white bg-gradient-to-br from-[#ffe9a8] to-[#ffd56a] shadow-[0_8px_0_rgba(230,180,60,0.45),0_25px_50px_rgba(61,42,74,0.12)]">
                   <motion.div
                     className="absolute inset-x-0 top-0 z-20 origin-top"
                     animate={
@@ -49,7 +49,7 @@ export function LetterStage({ onNext }: Props) {
                     style={{ transformStyle: 'preserve-3d' }}
                   >
                     <div
-                      className="mx-auto h-0 w-0 border-l-[190px] border-r-[190px] border-t-[110px] border-l-transparent border-r-transparent border-t-[#e8b64c]"
+                      className="mx-auto h-0 w-0 border-l-[190px] border-r-[190px] border-t-[110px] border-l-transparent border-r-transparent border-t-[#ffc94d]"
                       style={{ filter: 'drop-shadow(0 4px 8px rgba(0,0,0,0.08))' }}
                     />
                     <div className="absolute left-1/2 top-10 -translate-x-1/2 rounded-full border-[3px] border-white bg-rose px-3 py-1 text-xs font-extrabold tracking-wide text-white shadow">
@@ -72,7 +72,7 @@ export function LetterStage({ onNext }: Props) {
                     <p className="mt-1 text-xs font-bold text-ink/40">tap envelope to open</p>
                   </motion.div>
 
-                  <div className="absolute inset-x-0 bottom-0 z-30 h-28 bg-gradient-to-t from-[#e8b64c] to-[#e8b64c]" />
+                  <div className="absolute inset-x-0 bottom-0 z-30 h-28 bg-gradient-to-t from-[#f0b83a] to-[#ffd56a]" />
                   <div className="absolute bottom-4 left-1/2 z-40 -translate-x-1/2 font-display text-sm font-bold text-ink/55">
                     {phase === 'closed' ? 'tap to open ✉️' : 'opening…'}
                   </div>
@@ -87,7 +87,7 @@ export function LetterStage({ onNext }: Props) {
               initial={{ opacity: 0, y: 40, scale: 0.94, rotate: 1 }}
               animate={{ opacity: 1, y: 0, scale: 1, rotate: 0 }}
               transition={{ type: 'spring', stiffness: 220, damping: 16 }}
-              className="w-full rounded-[1.8rem] border-[4px] border-white bg-[linear-gradient(180deg,#fff8f5_0%,#fff0f0_100%)] p-8 shadow-[0_8px_0_rgba(230,57,86,0.15),0_30px_70px_rgba(230,57,86,0.18)] md:p-12"
+              className="w-full rounded-[1.8rem] border-[4px] border-white bg-[linear-gradient(180deg,#fffef8_0%,#fff5fb_100%)] p-8 shadow-[0_8px_0_rgba(255,107,157,0.15),0_30px_70px_rgba(255,107,157,0.18)] md:p-12"
             >
               <p className="text-center text-xs font-extrabold uppercase tracking-[0.28em] text-rose/70">
                 With love

@@ -6,12 +6,12 @@ import { StageShell } from '../components/StageShell'
 type Props = { onNext: () => void }
 
 const BALLOONS = [
-  { color: '#e63956', face: true, x: -90, delay: 0, sway: 10, scale: 1 },
-  { color: '#e78a7a', face: false, x: -30, delay: 0.15, sway: 14, scale: 0.88 },
-  { color: '#ffd56a', face: false, x: 35, delay: 0.28, sway: 12, scale: 0.95 },
-  { color: '#b03a5b', face: false, x: 95, delay: 0.1, sway: 16, scale: 0.85 },
-  { color: '#f0c297', face: false, x: 0, delay: 0.35, sway: 11, scale: 0.78 },
-  { color: '#ff8fa3', face: true, x: -55, delay: 0.22, sway: 13, scale: 0.9 },
+  { color: '#ff6b9d', face: true, x: -90, delay: 0, sway: 10, scale: 1 },
+  { color: '#7ec8ff', face: false, x: -30, delay: 0.15, sway: 14, scale: 0.88 },
+  { color: '#ffe566', face: false, x: 35, delay: 0.28, sway: 12, scale: 0.95 },
+  { color: '#c9b6ff', face: false, x: 95, delay: 0.1, sway: 16, scale: 0.85 },
+  { color: '#7eefc5', face: false, x: 0, delay: 0.35, sway: 11, scale: 0.78 },
+  { color: '#ff9ec7', face: true, x: -55, delay: 0.22, sway: 13, scale: 0.9 },
 ]
 
 export function BalloonWelcomeStage({ onNext }: Props) {
@@ -136,11 +136,11 @@ function WelcomeBalloon({
         <ellipse cx="28" cy="26" rx="8" ry="5" fill="#fff" opacity="0.5" />
         {face && (
           <>
-            <circle cx="36" cy="38" r="2.2" fill="#3d0a14" />
-            <circle cx="52" cy="38" r="2.2" fill="#3d0a14" />
+            <circle cx="36" cy="38" r="2.2" fill="#3d2a4a" />
+            <circle cx="52" cy="38" r="2.2" fill="#3d2a4a" />
             <path
               d="M40 46 Q46 50 52 46"
-              stroke="#3d0a14"
+              stroke="#3d2a4a"
               strokeWidth="2"
               fill="none"
               strokeLinecap="round"

@@ -81,10 +81,10 @@ function DaySkyDecor() {
         animate={{ scale: [1, 1.04, 1], opacity: [0.9, 1, 0.9] }}
         transition={{ repeat: Infinity, duration: 7, ease: 'easeInOut' }}
       >
-        <div className="absolute inset-[-45%] rounded-full bg-[#ff9aa8]/25 blur-2xl" />
+        <div className="absolute inset-[-45%] rounded-full bg-[#ffb4c8]/25 blur-2xl" />
         <div className="absolute inset-[-20%] rounded-full bg-[#ffe0a8]/30 blur-xl" />
         <div className="relative h-full w-full rounded-full bg-gradient-to-br from-[#fff6e8] via-[#ffe3b0] to-[#ffc98a] shadow-[0_0_40px_rgba(255,200,140,0.55)]" />
-        <div className="absolute right-[18%] top-[22%] h-[58%] w-[58%] rounded-full bg-[#6e1b2e]/28" />
+        <div className="absolute right-[18%] top-[22%] h-[58%] w-[58%] rounded-full bg-[#5a3d7a]/28" />
       </motion.div>
 
       {/* Soft mist ribbons instead of cartoon clouds */}
@@ -135,21 +135,21 @@ function GrassGround() {
       >
         <path
           d="M0 90 Q200 40 420 75 T840 55 T1200 80 T1440 60 L1440 220 L0 220 Z"
-          fill="#6e1b2e"
+          fill="#6b3d5c"
           opacity="0.85"
         />
         <path
           d="M0 120 Q240 70 480 110 T960 90 T1280 115 T1440 100 L1440 220 L0 220 Z"
-          fill="#4a1120"
+          fill="#4a2a45"
         />
         <path
           d="M0 155 Q300 125 600 150 T1100 140 T1440 155 L1440 220 L0 220 Z"
-          fill="#3d0c1a"
+          fill="#3a2038"
           opacity="0.9"
         />
       </svg>
       {/* Soft rose glow along horizon */}
-      <div className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-[#ff7a8a]/20 to-transparent" />
+      <div className="absolute inset-x-0 top-0 h-16 bg-gradient-to-b from-[#ff8fab]/20 to-transparent" />
       {[10, 26, 44, 62, 78, 90].map((left, i) => (
         <motion.span
           key={left}
@@ -210,7 +210,7 @@ function NightSkyDecor() {
         animate={{ opacity: [0.85, 1, 0.85] }}
         transition={{ repeat: Infinity, duration: 3 }}
       />
-      <div className="absolute inset-x-0 bottom-0 h-[18%] bg-gradient-to-t from-[#1c060c] to-transparent" />
+      <div className="absolute inset-x-0 bottom-0 h-[18%] bg-gradient-to-t from-[#1a1230] to-transparent" />
     </div>
   )
 }

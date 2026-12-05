@@ -301,8 +301,8 @@ function GiftBox({ closed }: { closed: boolean }) {
       <div className="absolute inset-x-6 bottom-2 h-6 rounded-full bg-rose/25 blur-md" />
 
       <div className="absolute bottom-0 left-1/2 h-28 w-36 -translate-x-1/2 overflow-hidden rounded-2xl border-[3px] border-white bg-gradient-to-b from-[#ff8a8a] to-[#ff5c5c] shadow-[0_8px_0_rgba(220,60,60,0.4)] md:h-32 md:w-40">
-        <div className="absolute inset-y-0 left-1/2 w-8 -translate-x-1/2 bg-gradient-to-b from-[#ffd56a] to-[#e8b64c]" />
-        <div className="absolute left-0 right-0 top-10 h-8 bg-gradient-to-r from-[#e8b64c] via-[#ffd56a] to-[#e8b64c]" />
+        <div className="absolute inset-y-0 left-1/2 w-8 -translate-x-1/2 bg-gradient-to-b from-[#ffe566] to-[#ffd56a]" />
+        <div className="absolute left-0 right-0 top-10 h-8 bg-gradient-to-r from-[#ffd56a] via-[#ffe566] to-[#ffd56a]" />
 
         {!closed && (
           <motion.div
@@ -329,12 +329,12 @@ function GiftBox({ closed }: { closed: boolean }) {
         style={{ originX: 0.2, originY: 1 }}
       >
         <div className="relative h-full w-full rounded-2xl border-[3px] border-white bg-gradient-to-b from-[#ff9a9a] to-[#ff6b6b] shadow-lg">
-          <div className="absolute inset-y-0 left-1/2 w-8 -translate-x-1/2 bg-gradient-to-b from-[#ffd56a] to-[#e8b64c]" />
+          <div className="absolute inset-y-0 left-1/2 w-8 -translate-x-1/2 bg-gradient-to-b from-[#ffe566] to-[#ffd56a]" />
           <div className="absolute -top-5 left-1/2 flex -translate-x-1/2 items-center">
-            <div className="h-8 w-8 -rotate-12 rounded-full border-2 border-white bg-[#ffd56a] shadow" />
-            <div className="h-8 w-8 rotate-12 rounded-full border-2 border-white bg-[#e8b64c] shadow" />
+            <div className="h-8 w-8 -rotate-12 rounded-full border-2 border-white bg-[#ffe566] shadow" />
+            <div className="h-8 w-8 rotate-12 rounded-full border-2 border-white bg-[#ffd56a] shadow" />
           </div>
-          <div className="absolute -top-1 left-1/2 h-4 w-4 -translate-x-1/2 rounded-full border-2 border-white bg-[#e8b64c]" />
+          <div className="absolute -top-1 left-1/2 h-4 w-4 -translate-x-1/2 rounded-full border-2 border-white bg-[#f0b83a]" />
         </div>
       </motion.div>
 
